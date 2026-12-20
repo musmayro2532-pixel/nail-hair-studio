@@ -156,6 +156,38 @@
 <footer>
     <p>📍 Nail & Hair Studio | โทร: 08X-XXX-XXXX | LINE OA: @nailhairstudio</p>
 </footer>
-
+function changeNailColor(color, name) {
+const nails = document.querySelectorAll('.nail');
+nails.forEach(nail => nail.style.backgroundColor = color);
+document.getElementById('selected-color-name').innerText = name;
+currentNailColor = name;
+}
+function filterHair(faceType, btn) {
+document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+btn.classList.add('active');
+const cards = document.querySelectorAll('.hair-card');
+cards.forEach(card => {
+if (faceType === 'all' || card.getAttribute('data-face') === faceType) {
+card.style.display = 'block';
+} else {
+card.style.display = 'none';
+}
+});
+}
+function selectForBooking(serviceText) {
+const detailBox = document.getElementById('cust-detail');
+if (detailBox.value) {
+detailBox.value += '\n+ ' + serviceText;
+} else {
+detailBox.value = '- ' + serviceText;
+}
+document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+}
+function submitBooking(e) {
+e.preventDefault();
+const name = document.getElementById('cust-name').value;
+const detail = document.getElementById('cust-detail').value;
+alert(ขอบคุณคุณ ${name} ครับ!\nระบบบันทึกข้อมูลการจองเรียบร้อยแล้ว:\n${detail}\n\nทางร้านจะติดต่อกลับเพื่อยืนยันคิวเร็วๆ นี้ครับ);
+}
 <script>
     let currentNailColor = 'ชมพูพีช (Peach Pink)';
