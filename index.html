@@ -1,193 +1,146 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nail & Hair Studio - ร้านทำผมและทำเล็บครบวงจร</title>
-    <style>
-        * { box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #fffafb; color: #333; scroll-behavior: smooth; }
-        header { background-color: #f8d7da; padding: 15px 20px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
-        header h1 { margin: 0; color: #842029; font-size: 24px; }
-        nav { margin-top: 8px; }
-        nav a { margin: 0 10px; text-decoration: none; color: #842029; font-weight: 500; font-size: 14px; }
-        
-        .hero { text-align: center; padding: 60px 20px; background: linear-gradient(135deg, #fce8eb 0%, #fff0f3 100%); }
-        .hero h2 { color: #b03a5b; margin-bottom: 10px; }
-        .btn { background-color: #d63384; color: white; padding: 12px 28px; text-decoration: none; border-radius: 25px; font-weight: bold; display: inline-block; margin-top: 15px; border: none; cursor: pointer; transition: 0.2s; font-size: 16px; }
-        .btn:hover { background-color: #b02a6b; }
-        
-        .container { max-width: 850px; margin: 30px auto; padding: 0 20px; }
-        .card-box { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 35px; }
-        h2.section-title { color: #b03a5b; border-bottom: 2px solid #fce8eb; padding-bottom: 10px; margin-top: 0; }
-
-        .service-item { display: flex; justify-content: space-between; border-bottom: 1px dashed #e0e0e0; padding: 12px 0; }
-
-        .nail-preview { display: flex; justify-content: center; gap: 15px; margin: 20px 0; align-items: flex-end; height: 130px; background: #faecee; padding: 20px; border-radius: 12px; }
-        .finger { width: 32px; background: #f3c6b6; border-radius: 16px 16px 5px 5px; display: flex; justify-content: center; }
-        .nail { width: 24px; height: 35px; background: #ff6b81; border-radius: 12px 12px 4px 4px; margin-top: -12px; transition: 0.3s; box-shadow: inset -2px -2px 5px rgba(0,0,0,0.1); }
-        .color-palette { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-        .color-btn { width: 36px; height: 36px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.2); cursor: pointer; transition: 0.2s; }
-        .color-btn:hover { transform: scale(1.1); }
-
-        .filter-group { margin-bottom: 15px; display: flex; gap: 8px; flex-wrap: wrap; }
-        .filter-btn { padding: 8px 16px; border: 1px solid #d63384; background: white; color: #d63384; border-radius: 20px; cursor: pointer; }
-        .filter-btn.active { background: #d63384; color: white; }
-        .hair-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 15px; }
-        .hair-card { border: 1px solid #f0f0f0; border-radius: 12px; padding: 15px; text-align: center; background: #fffcfd; }
-        .hair-card h4 { margin: 10px 0 5px; color: #333; }
-        .select-service-btn { background: #fce8eb; color: #b03a5b; border: 1px solid #f8d7da; padding: 8px 15px; border-radius: 15px; cursor: pointer; margin-top: 10px; width: 100%; font-weight: bold; }
-        .select-service-btn:hover { background: #d63384; color: white; }
-
-        .form-group { margin-bottom: 15px; }
-        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 14px; }
-        .form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 8px; font-size: 15px; }
-        
-        footer { text-align: center; padding: 25px; background-color: #333; color: white; margin-top: 40px; font-size: 14px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nail & Hair Studio - ร้านทำผมและทำเล็บ</title>
+<style>
+*{box-sizing:border-box}body{font-family:sans-serif;margin:0;background:#fffafb;color:#333;scroll-behavior:smooth}
+header{background:#f8d7da;padding:15px;text-align:center;position:sticky;top:0;z-index:100}
+header h1{margin:0;color:#842029;font-size:22px}
+nav{margin-top:8px}nav a{margin:0 8px;text-decoration:none;color:#842029;font-size:14px;font-weight:bold}
+.hero{text-align:center;padding:40px 20px;background:#fce8eb}
+.btn{background:#d63384;color:#fff;padding:12px 24px;text-decoration:none;border-radius:25px;font-weight:bold;display:inline-block;margin-top:10px;border:none;cursor:pointer;font-size:15px}
+.container{max-width:800px;margin:20px auto;padding:0 15px}
+.card{background:#fff;padding:20px;border-radius:15px;box-shadow:0 4px 12px rgba(0,0,0,0.05);margin-bottom:25px}
+h2.title{color:#b03a5b;border-bottom:2px solid #fce8eb;padding-bottom:8px;margin-top:0;font-size:18px}
+.item{display:flex;justify-content:space-between;border-bottom:1px dashed #ddd;padding:10px 0}
+.tryon{text-align:center;background:#fff5f7;padding:15px;border-radius:12px;border:2px dashed #f8d7da}
+.canvas-box{position:relative;width:260px;height:320px;margin:15px auto;background:#eee;border-radius:12px;overflow:hidden;border:2px solid #d63384;touch-action:none}
+#user-photo{width:100%;height:100%;object-fit:cover;display:none}
+#hair-overlay{position:absolute;top:25px;left:30px;width:200px;cursor:move;display:none}
+.pills{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:10px 0}
+.pill{padding:6px 12px;border:1px solid #d63384;background:#fff;color:#d63384;border-radius:20px;cursor:pointer;font-size:13px;font-weight:bold}
+.pill.active{background:#d63384;color:#fff}
+.nails{display:flex;justify-content:center;gap:12px;margin:15px 0;align-items:flex-end;height:110px;background:#faecee;padding:15px;border-radius:12px}
+.finger{width:28px;background:#f3c6b6;border-radius:14px 14px 4px 4px;display:flex;justify-content:center}
+.nail{width:20px;height:30px;background:#ff6b81;border-radius:10px 10px 4px 4px;margin-top:-10px;transition:0.3s}
+.colors{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.c-btn{width:32px;height:32px;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 4px rgba(0,0,0,0.2);cursor:pointer}
+.sub-btn{background:#fce8eb;color:#b03a5b;border:1px solid #f8d7da;padding:8px 16px;border-radius:20px;cursor:pointer;margin-top:10px;font-weight:bold}
+.fg{margin-bottom:12px}.fg label{display:block;margin-bottom:4px;font-weight:bold;font-size:14px}
+.fg input,.fg textarea{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:14px}
+footer{text-align:center;padding:20px;background:#333;color:#fff;font-size:13px}
+</style>
 </head>
 <body>
-
 <header>
-    <h1>✨ Nail & Hair Studio</h1>
-    <nav>
-        <a href="#services">บริการและราคา</a>
-        <a href="#nail-studio">ลองสีเล็บ</a>
-        <a href="#hair-studio">เลือกทรงผม</a>
-        <a href="#booking">จองคิว</a>
-    </nav>
+  <h1>✨ Nail & Hair Studio</h1>
+  <nav><a href="#hair">ลองทรงผม</a><a href="#nail">ลองสีเล็บ</a><a href="#price">ราคา</a><a href="#book">จองคิว</a></nav>
 </header>
-
 <section class="hero">
-    <h2>สวยครบจบในที่เดียว โดยช่างผู้เชี่ยวชาญ</h2>
-    <p>เปิดให้บริการทุกวัน 10:00 - 20:00 น.</p>
-    <a href="#booking" class="btn">จองคิวออนไลน์ทันที</a>
+  <h2>สวยครบจบในที่เดียว คุยกับช่างเข้าใจตรงกัน</h2>
+  <p>อัปโหลดรูปหน้าเพื่อลองทรงผมและสีเล็บก่อนเข้ารับบริการ</p>
+  <a href="#hair" class="btn">เริ่มลองทรงผมเลย</a>
 </section>
-
 <div class="container">
-    <div class="card-box" id="services">
-        <h2 class="section-title">📋 รายการบริการและราคา</h2>
-        <div class="service-item"><span>ตัดผม + สระไดร์</span><span>350 บาท</span></div>
-        <div class="service-item"><span>ทำสีผมแฟชั่น / ไฮไลท์</span><span>เริ่มต้น 1,500 บาท</span></div>
-        <div class="service-item"><span>ทาสีเจลมือ (สีพื้น)</span><span>300 บาท</span></div>
-        <div class="service-item"><span>ต่อเล็บ PVC + เพ้นท์ลาย</span><span>เริ่มต้น 650 บาท</span></div>
+  <div class="card" id="hair">
+    <h2 class="title">💇‍♀️ ลองทรงผมบนใบหน้าของคุณ</h2>
+    <div class="tryon">
+      <input type="file" id="up" accept="image/*" style="display:none" onchange="loadImg(event)">
+      <button class="btn" style="margin:0;font-size:14px" onclick="document.getElementById('up').click()">📷 เลือกรูปหน้าของคุณ / ถ่ายรูป</button>
+      <div class="canvas-box">
+        <div id="msg" style="padding-top:130px;color:#888;font-size:13px">กดปุ่มด้านบนเพื่อเลือกรูปใบหน้า</div>
+        <img id="user-photo">
+        <svg id="hair-overlay" viewBox="0 0 200 220"></svg>
+      </div>
+      <div id="ctrl" style="display:none">
+        <div style="font-size:12px;color:#b03a5b">👆 ใช้นิ้วหรือเมาส์ลากทรงผมบนรูปเพื่อขยับตำแหน่ง</div>
+        <div style="margin:8px 0;font-size:13px">ขนาดผม: <input type="range" min="120" max="280" value="200" oninput="document.getElementById('hair-overlay').style.width=this.value+'px'"></div>
+        <div class="pills">
+          <button class="pill active" onclick="setStyle('bob','บ๊อบสั้นประบ่า',this)">บ๊อบสั้นประบ่า</button>
+          <button class="pill" onclick="setStyle('long','ผมยาวสไลด์',this)">ผมยาวสไลด์</button>
+          <button class="pill" onclick="setStyle('bangs','หน้าม้าซีทรู',this)">หน้าม้าซีทรู</button>
+        </div>
+        <div class="colors">
+          <button class="c-btn" style="background:#1f1a17" onclick="setHColor('#1f1a17')"></button>
+          <button class="c-btn" style="background:#5c3a21" onclick="setHColor('#5c3a21')"></button>
+          <button class="c-btn" style="background:#a66e38" onclick="setHColor('#a66e38')"></button>
+          <button class="c-btn" style="background:#7a2e3d" onclick="setHColor('#7a2e3d')"></button>
+        </div>
+        <button class="sub-btn" onclick="toBook('ทรงผม: '+hName)">✅ จองทรงผมนี้</button>
+      </div>
     </div>
-
-    <div class="card-box" id="nail-studio">
-        <h2 class="section-title">💅 ทดลองสีเล็บเจล (Virtual Nail Studio)</h2>
-        <p style="font-size: 14px; color: #666;">จิ้มเลือกสีด้านล่างเพื่อดูตัวอย่างสีบนนิ้วมือ แล้วกดจองสีที่ชอบได้เลย:</p>
-        <div class="nail-preview">
-            <div class="finger" style="height: 80px;"><div class="nail"></div></div>
-            <div class="finger" style="height: 100px;"><div class="nail"></div></div>
-            <div class="finger" style="height: 110px;"><div class="nail"></div></div>
-            <div class="finger" style="height: 95px;"><div class="nail"></div></div>
-            <div class="finger" style="height: 70px;"><div class="nail"></div></div>
-        </div>
-        <div class="color-palette">
-            <button class="color-btn" style="background: #ff6b81;" onclick="changeNailColor('#ff6b81', 'ชมพูพีช (Peach Pink)')"></button>
-            <button class="color-btn" style="background: #800020;" onclick="changeNailColor('#800020', 'แดงไวน์ (Burgundy)')"></button>
-            <button class="color-btn" style="background: #f3e5dc;" onclick="changeNailColor('#f3e5dc', 'นู้ดครีม (Cream Nude)')"></button>
-            <button class="color-btn" style="background: #a3c1ad;" onclick="changeNailColor('#a3c1ad', 'เขียวมัทฉะ (Sage Green)')"></button>
-            <button class="color-btn" style="background: #2c2c2c;" onclick="changeNailColor('#2c2c2c', 'ดำเงา (Glossy Black)')"></button>
-        </div>
-        <div style="text-align: center; margin-top: 15px;">
-            <p>สีที่เลือก: <strong id="selected-color-name">ชมพูพีช (Peach Pink)</strong></p>
-            <button class="select-service-btn" style="max-width: 250px;" onclick="selectForBooking('ทำเล็บเจล สี' + currentNailColor)">จองทำสีเล็บนี้</button>
-        </div>
+  </div>
+  <div class="card" id="nail">
+    <h2 class="title">💅 ทดลองสีเล็บเจล</h2>
+    <div class="nails">
+      <div class="finger" style="height:65px"><div class="nail"></div></div>
+      <div class="finger" style="height:85px"><div class="nail"></div></div>
+      <div class="finger" style="height:95px"><div class="nail"></div></div>
+      <div class="finger" style="height:80px"><div class="nail"></div></div>
+      <div class="finger" style="height:60px"><div class="nail"></div></div>
     </div>
-
-    <div class="card-box" id="hair-studio">
-        <h2 class="section-title">💇‍♀️ ค้นหาทรงผมที่ใช่ตามรูปหน้า</h2>
-        <div class="filter-group">
-            <button class="filter-btn active" onclick="filterHair('all', this)">ทั้งหมด</button>
-            <button class="filter-btn" onclick="filterHair('round', this)">คนหน้ากลม</button>
-            <button class="filter-btn" onclick="filterHair('oval', this)">คนหน้ารูปไข่</button>
-            <button class="filter-btn" onclick="filterHair('square', this)">คนหน้าเหลี่ยม</button>
-        </div>
-        <div class="hair-grid">
-            <div class="hair-card" data-face="round">
-                <div style="font-size: 45px;">👩🏻</div>
-                <h4>เลเยอร์คัทประบ่า</h4>
-                <p style="font-size: 13px; color: #666;">ช่วยพรางแก้ม ทำให้หน้าดูเรียวยาวขึ้น</p>
-                <p><strong>450 บาท</strong> (1 ชม.)</p>
-                <button class="select-service-btn" onclick="selectForBooking('ตัดผมทรง เลเยอร์คัทประบ่า (450 บาท)')">จองทรงนี้</button>
-            </div>
-            <div class="hair-card" data-face="oval">
-                <div style="font-size: 45px;">👩🏻‍🦱</div>
-                <h4>ดัดลอนเมอร์เมด</h4>
-                <p style="font-size: 13px; color: #666;">เพิ่มวอลลุ่มให้ผมดูหนา มีมิติ</p>
-                <p><strong>1,800 บาท</strong> (3 ชม.)</p>
-                <button class="select-service-btn" onclick="selectForBooking('ทำผมทรง ดัดลอนเมอร์เมด (1,800 บาท)')">จองทรงนี้</button>
-            </div>
-            <div class="hair-card" data-face="square">
-                <div style="font-size: 45px;">👱🏻‍♀️</div>
-                <h4>หน้าม้าซีทรู + สไลด์กรอบหน้า</h4>
-                <p style="font-size: 13px; color: #666;">ลดความแข็งของช่วงกรามให้ดูละมุน</p>
-                <p><strong>500 บาท</strong> (1 ชม.)</p>
-                <button class="select-service-btn" onclick="selectForBooking('ตัดผมทรง หน้าม้าซีทรู + สไลด์กรอบหน้า (500 บาท)')">จองทรงนี้</button>
-            </div>
-        </div>
+    <div class="colors">
+      <button class="c-btn" style="background:#ff6b81" onclick="setNColor('#ff6b81','ชมพูพีช')"></button>
+      <button class="c-btn" style="background:#800020" onclick="setNColor('#800020','แดงไวน์')"></button>
+      <button class="c-btn" style="background:#f3e5dc" onclick="setNColor('#f3e5dc','นู้ดครีม')"></button>
+      <button class="c-btn" style="background:#a3c1ad" onclick="setNColor('#a3c1ad','เขียวมัทฉะ')"></button>
+      <button class="c-btn" style="background:#2c2c2c" onclick="setNColor('#2c2c2c','ดำเงา')"></button>
     </div>
-
-    <div class="card-box" id="booking">
-        <h2 class="section-title">📅 จองคิวรับบริการ</h2>
-        <form onsubmit="submitBooking(event)">
-            <div class="form-group">
-                <label>ชื่อ-นามสกุล / ชื่อเล่น *</label>
-                <input type="text" id="cust-name" placeholder="ระบุชื่อของคุณ" required>
-            </div>
-            <div class="form-group">
-                <label>เบอร์โทรศัพท์ หรือ LINE ID *</label>
-                <input type="text" id="cust-contact" placeholder="เช่น 081-234-5678 หรือ @lineid" required>
-            </div>
-            <div class="form-group">
-                <label>วันและเวลาที่ต้องการจอง *</label>
-                <input type="datetime-local" id="cust-datetime" required>
-            </div>
-            <div class="form-group">
-                <label>รายละเอียดบริการ / ทรงผม / สีเล็บที่เลือก</label>
-                <textarea id="cust-detail" rows="3" placeholder="เลือกบริการจากด้านบน หรือพิมพ์รายละเอียดที่ต้องการที่นี่..."></textarea>
-            </div>
-            <button type="submit" class="btn" style="width: 100%;">ยืนยันการจองคิว</button>
-        </form>
+    <div style="text-align:center;margin-top:10px">
+      <p style="margin:5px 0">สีที่เลือก: <strong id="n-txt">ชมพูพีช</strong></p>
+      <button class="sub-btn" onclick="toBook('สีเล็บ: '+nName)">✅ จองทำสีเล็บนี้</button>
     </div>
+  </div>
+  <div class="card" id="price">
+    <h2 class="title">📋 บริการและราคา</h2>
+    <div class="item"><span>ตัดผม + สระไดร์</span><span>350 บาท</span></div>
+    <div class="item"><span>ทำสีผมแฟชั่น</span><span>เริ่มต้น 1,500 บาท</span></div>
+    <div class="item"><span>ทาสีเจลมือ</span><span>300 บาท</span></div>
+    <div class="item"><span>ต่อเล็บ + เพ้นท์ลาย</span><span>เริ่มต้น 650 บาท</span></div>
+  </div>
+  <div class="card" id="book">
+    <h2 class="title">📅 จองคิวรับบริการ</h2>
+    <form onsubmit="done(event)">
+      <div class="fg"><label>ชื่อเล่น / ชื่อ-นามสกุล *</label><input type="text" id="cname" required></div>
+      <div class="fg"><label>เบอร์โทร / LINE ID *</label><input type="text" id="ctel" required></div>
+      <div class="fg"><label>วันและเวลาที่จอง *</label><input type="datetime-local" required></div>
+      <div class="fg"><label>รายละเอียดบริการที่เลือก</label><textarea id="cdetail" rows="3"></textarea></div>
+      <button type="submit" class="btn" style="width:100%">ยืนยันการจองคิว</button>
+    </form>
+  </div>
 </div>
-
-<footer>
-    <p>📍 Nail & Hair Studio | โทร: 08X-XXX-XXXX | LINE OA: @nailhairstudio</p>
-</footer>
-function changeNailColor(color, name) {
-const nails = document.querySelectorAll('.nail');
-nails.forEach(nail => nail.style.backgroundColor = color);
-document.getElementById('selected-color-name').innerText = name;
-currentNailColor = name;
-}
-function filterHair(faceType, btn) {
-document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-btn.classList.add('active');
-const cards = document.querySelectorAll('.hair-card');
-cards.forEach(card => {
-if (faceType === 'all' || card.getAttribute('data-face') === faceType) {
-card.style.display = 'block';
-} else {
-card.style.display = 'none';
-}
-});
-}
-function selectForBooking(serviceText) {
-const detailBox = document.getElementById('cust-detail');
-if (detailBox.value) {
-detailBox.value += '\n+ ' + serviceText;
-} else {
-detailBox.value = '- ' + serviceText;
-}
-document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
-}
-function submitBooking(e) {
-e.preventDefault();
-const name = document.getElementById('cust-name').value;
-const detail = document.getElementById('cust-detail').value;
-alert(ขอบคุณคุณ ${name} ครับ!\nระบบบันทึกข้อมูลการจองเรียบร้อยแล้ว:\n${detail}\n\nทางร้านจะติดต่อกลับเพื่อยืนยันคิวเร็วๆ นี้ครับ);
-}
+<footer>📍 Nail & Hair Studio | โทร: 08X-XXX-XXXX | LINE: @nailhairstudio</footer>
 <script>
-    let currentNailColor = 'ชมพูพีช (Peach Pink)';
+let nName='ชมพูพีช',hName='บ๊อบสั้นประบ่า',hCol='#1f1a17',hType='bob';
+function loadImg(e){
+  const f=e.target.files[0]; if(!f)return;
+  const r=new FileReader();
+  r.onload=ev=>{
+    const img=document.getElementById('user-photo');
+    img.src=ev.target.result; img.style.display='block';
+    document.getElementById('msg').style.display='none';
+    document.getElementById('hair-overlay').style.display='block';
+    document.getElementById('ctrl').style.display='block';
+    drawHair();
+  }; r.readAsDataURL(f);
+}
+function drawHair(){
+  const s=document.getElementById('hair-overlay');
+  if(hType==='bob') s.innerHTML=`<path d="M30,110 C20,40 60,10 100,10 C140,10 180,40 170,110 C175,145 160,165 145,160 C155,120 150,65 100,55 C50,65 45,120 55,160 C40,165 25,145 30,110 Z" fill="${hCol}" opacity="0.92"/>`;
+  else if(hType==='long') s.innerHTML=`<path d="M25,120 C15,40 55,10 100,10 C145,10 185,40 175,120 L185,210 L150,210 C155,140 150,65 100,55 C50,65 45,140 50,210 L15,210 Z" fill="${hCol}" opacity="0.92"/>`;
+  else s.innerHTML=`<path d="M25,120 C15,40 55,10 100,10 C145,10 185,40 175,120 L180,195 L150,195 C155,130 150,70 100,65 C50,70 45,130 50,195 L20,195 Z M55,55 Q75,85 95,55 Q115,85 145,55 L140,35 L60,35 Z" fill="${hCol}" opacity="0.92"/>`;
+}
+function setStyle(t,n,b){hType=t;hName=n;document.querySelectorAll('.pill').forEach(x=>x.classList.remove('active'));b.classList.add('active');drawHair();}
+function setHColor(c){hCol=c;drawHair();}
+const el=document.getElementById('hair-overlay'); let drag=false,sx,sy,il,it;
+el.addEventListener('pointerdown',e=>{drag=true;sx=e.clientX;sy=e.clientY;il=el.offsetLeft;it=el.offsetTop;el.setPointerCapture(e.pointerId);});
+el.addEventListener('pointermove',e=>{if(!drag)return;el.style.left=(il+e.clientX-sx)+'px';el.style.top=(it+e.clientY-sy)+'px';});
+el.addEventListener('pointerup',()=>drag=false);
+function setNColor(c,n){document.querySelectorAll('.nail').forEach(x=>x.style.backgroundColor=c);document.getElementById('n-txt').innerText=n;nName=n;}
+function toBook(txt){const d=document.getElementById('cdetail');d.value=d.value?d.value+'\n+ '+txt:'- '+txt;document.getElementById('book').scrollIntoView({behavior:'smooth'});}
+function done(e){e.preventDefault();alert('บันทึกการจองของ '+document.getElementById('cname').value+' เรียบร้อยแล้วครับ!');}
+</script>
+</body>
+</html>
